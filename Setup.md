@@ -1,4 +1,4 @@
-# Basic Setup
+## Basic Setup
 NodeCraft is in its early stages. Since this is the case, you'll need to do a little bit of setup before you can immediately use it.
 
 1. Ensure you have installed all the necessary modules by running `npm install` in the root directory.
