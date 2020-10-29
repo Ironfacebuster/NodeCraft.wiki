@@ -7,6 +7,9 @@ The server console is split into three sections.
 ### Top Left Section
 For the time being, the top left section shows you the server's CPU usage, RAM heap usage, and Ticks per Second.
 
+### Top Right Section
+Currently unused.
+
 ### Bottom Section
 The bottom section shows console logs, as well as the chat log.
 
