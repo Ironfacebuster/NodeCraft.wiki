@@ -1,5 +1,3 @@
-# The Server Console
-
 The server console, while relatively bare for now, provides some useful information.
 
 The server console is split into three sections.
