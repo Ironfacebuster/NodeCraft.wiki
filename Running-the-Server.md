@@ -1,5 +1,3 @@
-# Running the Server
-
 After you've set up the server to how you like it, you should get it running.
 
 1. Open a command prompt or terminal in the root directory of the server.
