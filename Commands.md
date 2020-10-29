@@ -1,4 +1,3 @@
-# Commands
 Commands in NodeCraft are individual javascript files, that get preloaded on server start-up.
 
 `Be sure to check back here for any command updates.`
