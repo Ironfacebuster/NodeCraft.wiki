@@ -13,4 +13,4 @@ The bottom section shows console logs, as well as the chat log.
 
 While the window is selected, you can type a chat message to send as the server. You can also scroll the chat log up and down using the `Up` and `Down` arrow keys. Note: the chat log scroll position resets when you send a chat message via the server console.
 
-`Notice: you cannot run commands from the server console, for now.`
+`Notice: you are able to run commands from the server console, but with limited support.`
