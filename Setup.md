@@ -14,4 +14,4 @@ To join the server, make sure it is running. If you are attempting to join from 
 Ex: `127.0.0.1:12345`
 
 ## Extra Information
-Most of the properties found in `properties.txt` should be self-explanatory. However, if the names aren't enough, you can view the comments throughout the file for extra help.
+Most of the properties found in `server.properties` should be self-explanatory. However, if the names aren't enough, you can view the comments throughout the file for extra help.
