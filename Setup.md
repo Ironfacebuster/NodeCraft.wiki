@@ -10,7 +10,7 @@ Optional step: You can **TRUST** your account by running `/trust [your username]
 
 After performing all of the above steps, you should be ready to run the server.
 
-To join the server, make sure it is running. If you are attempting to join from the same computer you have the server running on, you can use your localhost IP (127.0.0.1) followed by the PORT used in `properties.txt`
+To join the server, make sure it is running. If you are attempting to join from the same computer you have the server running on, you can use your localhost IP (127.0.0.1) followed by the PORT used in `server.properties`
 Ex: `127.0.0.1:12345`
 
 ## Extra Information
